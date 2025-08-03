@@ -1,9 +1,9 @@
 <?php 
 class Database {
-     private static $dbName = 'awebcons_ygestion' ;
+     private static $dbName = 'agestion' ;
      private static $dbHost = 'localhost' ; 
-     private static $dbUsername = 'awebcons_ygestion';
-     private static $dbUserPassword = 'njatosyhasina10Hasina';
+     private static $dbUsername = 'root';
+     private static $dbUserPassword = '';
      private static $conn = null;
   
     public static function connect() {
