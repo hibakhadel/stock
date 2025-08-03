@@ -1,0 +1,15 @@
+{
+    "name": "gestion-stock-facturation",
+    "description": "Stock and Billing Management System",
+    "type": "project",
+    "require": {
+        "php": "^7.4|^8.0",
+        "ext-pdo": "*",
+        "ext-json": "*"
+    },
+    "scripts": {
+        "post-install-cmd": [
+            "chmod -R 777 include/utilisateur/uploads/"
+        ]
+    }
+}
